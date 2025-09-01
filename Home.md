@@ -6,6 +6,6 @@ Team:
 * Gabriela Sanabria  
 * Jose Cardenas  
 
-[Entregable](url)
+[Entregable](https://github.com/MariaAcevedo11/RelaFit/wiki/Entregable)
 [Guía de estilo de programación](url)
 [Reglas de programación](url)
