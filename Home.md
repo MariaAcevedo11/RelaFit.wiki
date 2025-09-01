@@ -7,5 +7,5 @@ Team:
 * Jose Cardenas  
 
 [Entregable](https://github.com/MariaAcevedo11/RelaFit/wiki/Entregable)
-[Guía de estilo de programación](url)
+[Guía de estilo de programación](https://github.com/MariaAcevedo11/RelaFit/wiki/Guia-de-estilo-de-programacion)
 [Reglas de programación](url)
