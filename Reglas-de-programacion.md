@@ -1,8 +1,34 @@
-Defina en esta página las reglas que usted 
-considera esenciales de programación en su proyecto Django. Divida 
-las reglas por categorías (reglas para controladores, para modelos, 
-para vistas, para rutas, etc). Ejemplo de reglas esenciales: (i) Toda 
-ruta debe estar asociada a un View. (iii) Toda vista debe extender del 
-base.html. (iv) Todas los templates deben ser HTML. Etc. Nota: Si un 
-compañero envía un push que no siga las reglas definidas en las 2 
-páginas anteriores, remítalo a esa documentación.
+# Reglas de programación
+
+## **Reglas para Vistas (Views)**
+
+Todas las views deben implementarse como Clases, no funciones.
+
+Todas las clases dentro de views.py deben nombrarse con el formato:
+NombrePageView
+
+Ejemplo: ProductoPageView, UsuarioPageView.
+
+## **Reglas para Modelos (Models)**
+
+Todos los atributos de los modelos deben seguir el formato:
+atributoNombreModelo
+
+Ejemplos: idReserva, nombreCompletoUsuario, fechaVencimientoProducto.
+
+Los nombres de los modelos deben estar en PascalCase (ejemplo: Usuario, Producto, ItemCarrito).
+
+## **Reglas para Templates**
+
+Todos los templates deben ser archivos HTML.
+
+Todos los templates deben extender de base.html.
+
+
+## ** Reglas para Variables y Atributos **
+
+Las variables y atributos que no sean clases o modelos deben escribirse en camelCase.
+
+Ejemplos: numeroItems, totalCompra.
+
+Todas las variables deben ser nemotécnicas y descriptivas (evitar abreviaturas confusas).
