@@ -25,7 +25,7 @@ Todos los templates deben ser archivos HTML.
 Todos los templates deben extender de base.html.
 
 
-## ** Reglas para Variables y Atributos **
+## **Reglas para Variables y Atributos**
 
 Las variables y atributos que no sean clases o modelos deben escribirse en camelCase.
 
