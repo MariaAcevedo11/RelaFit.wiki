@@ -21,7 +21,8 @@ Los actores principales son:
 El beneficio principal de esta propuesta es ofrecer a los clientes una experiencia más organizada y accesible para planificar sus sesiones de masajes, optimizando la gestión de horarios y disponibilidad. Al mismo tiempo, se facilita al administrador el control de la oferta de productos y servicios, logrando una mejor administración del negocio.
 
 # 3. Diagrama de clases  
-<img width="1400" height="800" alt="diagramaClases" src="https://github.com/user-attachments/assets/484d0318-9b07-4d16-be14-d66e236f6572" />  
+![clases](https://github.com/user-attachments/assets/168d44e0-7eea-46da-9074-896608d53ffd)
+
   
 # 4. Diagrama de arquitectura  
 <Desarrolle un diagrama de la arquitectura MVT del proyecto, enfóquese en la 
