@@ -14,7 +14,14 @@ Ejemplo: ProductoPageView, UsuarioPageView.
 Todos los atributos de los modelos deben seguir el formato:
 atributoNombreModelo
 
-Ejemplos: idReserva, nombreCompletoUsuario, fechaVencimientoProducto.
+Ejemplos: idReserva, nombreCompletoUsuario, fechaVencimientoProducto. 
+
+Excepto las relaciones entre clases, estas seguirán el siguiente formato: 
+
+clase 
+
+Ejemplos: usuario, reserva, producto
+
 
 Los nombres de los modelos deben estar en PascalCase (ejemplo: Usuario, Producto, ItemCarrito).
 
