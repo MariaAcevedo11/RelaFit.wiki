@@ -1,8 +1,5 @@
 # 1. Logo equipo  
-<Dele una identidad a su equipo, diseñe un logo que represente a su equipo. 
-Coloque en este espacio el logo de su equipo (no importa si el logo no tiene nada 
-que ver con su proyecto). Lea el siguiente texto para que entienda que tipo de logo 
-esperamos. >  
+<img width="500" height="500" alt="Untitled design" src="https://github.com/user-attachments/assets/79b91c18-cd0b-4831-be84-5afbadce3a58" />
 
 # 2. Modelo verbal definitivo  
 
