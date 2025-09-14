@@ -1,6 +1,6 @@
 Welcome to the RelaFit wiki!  
 
-Una masajería que combina bienestar y cuidado personal con productos seleccionados para mimarte. Ahora, con su nueva página web, puedes reservar tus sesiones de relajación y adquirir tus productos favoritos de manera fácil y sin complicaciones, todo desde la comodidad de tu hogar. 
+A massage therapy center that combines wellness and self-care with carefully selected products to pamper you. Now, with its new website, you can easily book your relaxation sessions and purchase your favorite products hassle-free, all from the comfort of your home.
 
 Team:  
 * Maria Acevedo  
