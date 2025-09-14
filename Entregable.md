@@ -7,7 +7,7 @@ El proyecto consiste en el desarrollo de una página web que ofrece sesiones de 
 
 La plataforma permitirá a los usuarios consultar la disponibilidad de las sesiones de masajes y de los productos, además de realizar reservas en línea para asegurar con antelación la hora, la duración y el pago de las sesiones. En cuanto a los productos, estos podrán visualizarse y adquirirse en el lugar, aunque la página mostrará su disponibilidad.
 
-El alcance del proyecto contempla la creación de una interfaz que simule una pasarela de pagos, tanto para sesiones como para productos, sin realizar transacciones reales. Asimismo, se permitirá al administrador gestionar el catálogo de servicios y productos, es decir, agregar, modificar o eliminar sesiones y artículos disponibles.
+El alcance del proyecto contempla la creación de una interfaz que simule una reserva de tanto productos como sesiones. Asimismo, se permitirá al administrador gestionar el catálogo de servicios y productos, es decir, agregar, modificar o eliminar sesiones y artículos disponibles.
 
 Los actores principales son:
 
