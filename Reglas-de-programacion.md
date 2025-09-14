@@ -39,3 +39,7 @@ Ejemplos: usuario, reserva, productos, reseñaUsuario
 
 Ejemplos: calificaciónReseña, totalCompra.
 
+## **Reglas para Rutas**
+
+- Todos los nombres de las rutas deben estar en snake_case, si dos nombres es necesario 
+- Todas las rutas deben de venir de un view como clase (.as_view())
