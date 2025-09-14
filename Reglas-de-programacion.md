@@ -1,6 +1,6 @@
 # Reglas de programación
 
-## **Reglas para Vistas (Views)**
+## **Reglas para Vistas**
 
 - Todas las views deben implementarse como Clases, no funciones.
 
@@ -10,7 +10,7 @@ deben realizar la lógica de un template
 
 Cada view debe encargarse de un solo template.
 
-## **Reglas para Modelos (Models)**
+## **Reglas para Modelos**
 
 - Solo deben existir modelos que existan en el diagrama de clases. 
 
