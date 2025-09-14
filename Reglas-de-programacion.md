@@ -2,40 +2,40 @@
 
 ## **Reglas para Vistas (Views)**
 
-Todas las views deben implementarse como Clases, no funciones.
+- Todas las views deben implementarse como Clases, no funciones.
 
-Todas las clases dentro de views.py deben nombrarse con el formato:
+- Todas las clases dentro de views.py que realicen la lógica de un template deben nombrarse con el formato:
 NombrePageView
 
 Ejemplo: ProductoPageView, UsuarioPageView.
 
 ## **Reglas para Modelos (Models)**
 
-Todos los atributos de los modelos deben seguir el formato:
-atributoNombreModelo
+- Los nombres de los modelos deben estar en PascalCase (ejemplo: Usuario, Producto, Reserva).
 
-Ejemplos: idReserva, nombreCompletoUsuario, fechaVencimientoProducto. 
-
-Excepto las relaciones entre clases, estas seguirán el siguiente formato: 
-
-clase 
-
-Ejemplos: usuario, reserva, producto
-
-
-Los nombres de los modelos deben estar en PascalCase (ejemplo: Usuario, Producto, ItemCarrito).
+- Solo deben existir modelos que existan en el diagrama de clases. 
 
 ## **Reglas para Templates**
 
-Todos los templates deben ser archivos HTML.
-
-Todos los templates deben extender de base.html.
+- Todos los templates deben ser archivos HTML.
+- Todos los templates deben extender de base.html.
+- Todos los templates deberán estar en snake_case, si dos nombres es necesario. 
 
 
 ## **Reglas para Variables y Atributos**
 
-Las variables y atributos que no sean clases o modelos deben escribirse en camelCase.
+- Todas las variables deben ser nemotécnicas y descriptivas (evitar abreviaturas confusas).
 
-Ejemplos: numeroItems, totalCompra.
+- Todos los atributos de los modelos deben seguir el formato:
+atributoNombreModelo
 
-Todas las variables deben ser nemotécnicas y descriptivas (evitar abreviaturas confusas).
+Ejemplos: idReserva, nombreCompletoUsuario, fechaVencimientoProducto. 
+
+- Excepto las relaciones entre modelos, estas no seguirán un formato en específico aparte de ser nemotécnicos, se nombrarán a conveniencia del programador.
+
+Ejemplos: usuario, reserva, productos, reseñaUsuario
+
+- Las variables y atributos que no sean clases o modelos deben escribirse en camelCase.
+
+Ejemplos: calificaciónReseña, totalCompra.
+
