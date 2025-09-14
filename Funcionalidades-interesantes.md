@@ -26,4 +26,6 @@ Complementando la búsqueda textual, implementamos filtros avanzados para produc
 
 - Views.py: línea 171 hasta 197 
 - Producto.html: línea 10 hasta 49
+
+
 Estas funcionalidades trabajan en conjunto para crear una experiencia de usuario cohesiva, intuitiva y eficiente, reflejando nuestro compromiso con la innovación tecnológica y la satisfacción del cliente en el ámbito del wellness y cuidado personal.
