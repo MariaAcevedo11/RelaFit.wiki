@@ -1,19 +1,19 @@
-## Views
+## Guía para Views
 
 - Todas las clases dentro de views.py que realicen la lógica de un template deben nombrarse con el formato:
 NombrePageView
 
 Ejemplo: ProductoPageView, UsuarioPageView.
 
-## Modelos
+## Guía para Modelos
 
 - Los nombres de los modelos deben estar en PascalCase (ejemplo: Usuario, Producto, Reserva).
 
-## Templates
+## Guía para Templates
 
 - Todos los templates deberán estar en snake_case, si dos nombres es necesario. 
 
-## Variables y atributos 
+## Guía para variables y atributos 
 
 - Todos los atributos de los modelos deben seguir el formato:
 atributoNombreModelo
@@ -28,5 +28,5 @@ Ejemplos: usuario, reserva, productos, reseñaUsuario
 
 Ejemplos: calificaciónReseña, totalCompra.
 
-## Rutas
+## Guía para rutas
 - Todos los nombres de las rutas deben estar en snake_case, si dos nombres es necesario 
