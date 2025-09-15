@@ -18,7 +18,7 @@ Cada view debe encargarse de un solo template.
 
 - Todos los templates deben ser archivos HTML.
 - Todos los templates deben extender de base.html.
-
+- Todos los templates deben estar organizados en carpetas según su modelo de proveniencia. Ej: templates/producto/producto.html, templates/sesion/ sesion_list.html
 
 ## **Reglas para Variables y Atributos**
 
