@@ -23,6 +23,4 @@ El beneficio principal de esta propuesta es ofrecer a los clientes una experienc
 
   
 # 4. Diagrama de arquitectura  
-<Desarrolle un diagrama de la arquitectura MVT del proyecto, enfóquese en la 
-relación entre los clientes y el servidor, y especifique claramente las capas MVT en 
-el diagrama.>
+![Sin título](https://github.com/user-attachments/assets/be884355-c156-4d79-ad8d-76dab80caf70)
